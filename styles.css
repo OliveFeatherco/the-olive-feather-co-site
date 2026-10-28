@@ -72,7 +72,7 @@
 .home-page .gallery-note .eyebrow{margin-bottom:10px}
 .home-page .gallery-note-copy>p:not(.eyebrow){margin-bottom:12px}
 .home-page .process{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center;gap:7%;text-align:left}
-.home-page .process-photo{width:100%;max-width:420px;aspect-ratio:1;object-fit:cover;border-radius:39% 45% 37% 43% / 28% 34% 37% 32%;border:5px solid var(--brass);justify-self:center}
+.home-page .process-photo{width:100%;height:auto;max-width:420px;aspect-ratio:1;object-fit:cover;border-radius:39% 45% 37% 43% / 28% 34% 37% 32%;border:5px solid var(--brass);justify-self:center}
 .home-page .process-copy{max-width:620px}
 .home-page .process p:not(.eyebrow){margin:18px 0}
 .home-page .process .text-link:hover{color:var(--beige)}

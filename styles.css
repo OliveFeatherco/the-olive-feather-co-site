@@ -61,3 +61,45 @@
 
 /* Lightning quietly occupies the social section corner, without a link. */
 .homepage-duck{display:block;width:110px;height:auto;max-width:100%;margin:24px 0 -32px auto;pointer-events:none;user-select:none}@media(max-width:600px){.homepage-duck{width:90px;margin-top:20px;margin-bottom:-20px}}
+
+/* A fuller homepage, with compact product pairs and a visual maker section.
+   Scoped here so the separate gallery and story pages keep their own layouts. */
+.home-page .collection{background-color:var(--beige);background-image:radial-gradient(#3545350a .65px,transparent .65px);background-size:5px 5px}
+.home-page .gallery-note{display:grid;grid-template-columns:130px minmax(0,1fr);gap:28px;align-items:center;max-width:none;width:100%;padding:28px 34px}
+.home-page .gallery-note-photo{width:130px;height:150px;object-fit:cover;border-radius:40% 45% 38% 42%}
+.home-page .gallery-note h3{font-size:2rem;margin-bottom:12px}
+.home-page .gallery-note h3 br{display:none}
+.home-page .gallery-note .eyebrow{margin-bottom:10px}
+.home-page .gallery-note-copy>p:not(.eyebrow){margin-bottom:12px}
+.home-page .process{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center;gap:7%;text-align:left}
+.home-page .process-photo{width:100%;max-width:420px;aspect-ratio:1;object-fit:cover;border-radius:39% 45% 37% 43% / 28% 34% 37% 32%;border:5px solid var(--brass);justify-self:center}
+.home-page .process-copy{max-width:620px}
+.home-page .process p:not(.eyebrow){margin:18px 0}
+.home-page .process .text-link:hover{color:var(--beige)}
+@media(min-width:701px){
+ .home-page .collection{padding:64px max(6%,calc((100% - 1160px)/2))}
+ .home-page .section-heading{margin-bottom:34px;gap:36px}
+ .home-page .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 54px;max-width:1100px}
+ .home-page .gallery figure{display:flex;flex-direction:column;align-items:stretch;gap:0;min-width:0}
+ .home-page .gallery figure img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-width:5px}
+ .home-page .gallery figcaption{padding:18px 8px 0}
+ .home-page .gallery figcaption h3{font-size:clamp(1.5rem,2.2vw,2rem)}
+ .home-page .gallery figcaption p{max-width:440px;margin-top:8px}
+ .home-page .gallery-note{grid-column:1/-1;margin-top:4px}
+ .home-page .process{padding:60px max(7%,calc((100% - 1120px)/2))}
+ .home-page .contact{padding:52px 7% 38px}
+ .home-page .contact h2{font-size:clamp(2.2rem,3.2vw,3rem);margin-bottom:16px}
+ .home-page .contact-links{margin-top:18px}
+ .home-page .homepage-duck{margin-top:0;margin-bottom:0}
+}
+@media(max-width:700px){
+ .home-page .process{grid-template-columns:1fr;gap:30px}
+ .home-page .process-photo{max-width:280px}
+ .home-page .gallery-note{grid-template-columns:90px minmax(0,1fr);padding:24px;gap:20px}
+ .home-page .gallery-note-photo{width:90px;height:120px}
+ .home-page .gallery-note h3{font-size:1.8rem}
+}
+@media(max-width:400px){
+ .home-page .gallery-note{grid-template-columns:1fr}
+ .home-page .gallery-note-photo{display:none}
+}
